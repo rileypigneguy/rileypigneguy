@@ -1,6 +1,8 @@
-# Hi, I'm Riley
+# Riley Pigneguy
 
-I'm studying a Bachelor of Advanced Computer Science (Honours) at UWA in Perth, majoring in artificial intelligence. I like building full-stack web apps that turn messy data into something useful.
+**AI student at UWA. I build full-stack web apps that turn messy data into something useful.**
+
+I'm studying a Bachelor of Advanced Computer Science (Honours) at UWA in Perth, majoring in artificial intelligence.
 
 - **Building with:** TypeScript, JavaScript, Python, Next.js, React, Node.js, PostgreSQL, D3
 - **Interested in:** AI and knowledge representation, data visualisation, personal finance tools
