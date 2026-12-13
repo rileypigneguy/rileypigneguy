@@ -25,4 +25,5 @@ The code for these is private, but the sites are live.
 | Site | What it is | Built with |
 | --- | --- | --- |
 | [The Sound Sculptor](https://thesoundsculptor.com.au/) | Storefront for junior primary classroom music resources, with audio demos, Stripe checkout and digital downloads | Cloudflare Workers, Stripe |
+| [Michael Pignéguy](https://michaelpigneguy.com/) | Official site for a Perth composer and drummer, with a mailing list signup and booking enquiry form | Vite, Vercel, Resend |
 | [Danielle Thompson](https://daniellethompson.au/) | Portfolio site for an artist, with a contact form | Next.js, TypeScript, Tailwind CSS |
