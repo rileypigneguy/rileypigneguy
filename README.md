@@ -14,8 +14,8 @@ I'm studying a Bachelor of Advanced Computer Science (Honours) at UWA in Perth, 
 | --- | --- | --- |
 | [Graph FM](https://github.com/rileypigneguy/graph-fm) | Turns a Last.fm listening history into interactive charts and rankings | Node.js, D3, Vercel Functions |
 | [Net Worth Tracker](https://riley-pigneguy-portfolio.vercel.app/) | Tracks cash, shares, trades and FX in one dashboard with performance analytics (private code, screenshots on my portfolio) | Next.js, TypeScript, PostgreSQL |
-| [MamaCare](https://github.com/uwa-spgh/cits3200-mamacare) | Team-built pregnancy support app in English and Nepali | React Native, Expo, TypeScript |
-| [GradeTracker](https://github.com/alyshaprompruek/CITS3403_project) | Team-built web app for tracking uni grades and goals | Python, Flask |
+| [MamaCare](https://github.com/uwa-spgh/cits3200-mamacare) | UWA group project (CITS3200): a pregnancy support app in English and Nepali | React Native, Expo, TypeScript |
+| [GradeTracker](https://github.com/alyshaprompruek/CITS3403_project) | UWA group project (CITS3403): a web app for tracking uni grades and goals | Python, Flask |
 | [Portfolio](https://github.com/rileypigneguy/portfolio) | My personal site, built without a framework | HTML, CSS, JavaScript |
 
 ## Live sites I've built
